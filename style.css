@@ -1,24 +1,30 @@
 body{
   background-color:rgb(254, 244, 231);
 }
+
 div{
     display: flex;
     padding:80px;
     margin:20px;
 }
+
 a{
   transition:0.3s;
 }
+
 hr{
   height:5px;
   background-color:rgb(255, 215, 215);
   border:0px;
 }
+
 nav{
   text-align:center;
   justify-content: center;
   padding-bottom: 20px;
+  background-color: rgb(254, 217, 217);
 }
+
 nav a{
   flex:1;
   flex-direction: row;
@@ -31,14 +37,17 @@ nav a{
   margin:40px;
 }
 
-/* Challenge 7: Make the font for all elements Arial */
+#currentpage{
+  background-color: rgb(255, 183, 177) !important;
+}
 
-/* Challenge 8: Remove the underline for all hyperlinks */
 a{
   font-size:larger;
   text-decoration:none;
   background-color: rgb(254, 217, 217);
 }
+
+
 /* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
 nav a:hover{
   color:crimson;
@@ -56,13 +65,15 @@ nav a:hover{
 .main{
   display: flex;
   background-color: rgb(254, 199, 199);
-  font-size:larger;
-  color:rgb(231, 86, 86);
+  font-size:x-large;
+  color:rgb(249, 101, 101);
 }
 .main img{
   height:250px;
   padding:10px;
+  margin-right: 20px;
   filter:saturate(1.5);
+  border-style:double;
   justify-content: center;
 }
 
