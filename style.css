@@ -66,7 +66,7 @@ nav a:hover{
   justify-content: center;
 }
 
-#guide div{
+#guide{
   display:flex;
   flex:1;
   align-items: center;
