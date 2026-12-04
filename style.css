@@ -1,0 +1,75 @@
+body{
+  background-color:rgb(254, 244, 231);
+}
+div{
+    display: flex;
+    padding:80px;
+    margin:20px;
+}
+a{
+  transition:0.3s;
+}
+hr{
+  height:5px;
+  background-color:rgb(255, 215, 215);
+  border:0px;
+}
+nav{
+  text-align:center;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+nav a{
+  flex:1;
+  flex-direction: row;
+  color:rgb(254, 85, 113);
+  margin:0 10px 0 10px;
+  display:inline-block;
+  width:20%;
+  text-align:center;
+  justify-content: center;
+  margin:40px;
+}
+
+/* Challenge 7: Make the font for all elements Arial */
+
+/* Challenge 8: Remove the underline for all hyperlinks */
+a{
+  font-size:larger;
+  text-decoration:none;
+  background-color: rgb(254, 217, 217);
+}
+/* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
+nav a:hover{
+  color:crimson;
+
+}
+/* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
+.banner{
+  font-family: "Times New Roman", Times, serif;
+  color:white;
+  background-color:lightcoral;
+  align-items: center;
+  justify-content: center;
+}
+/* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
+.main{
+  display: flex;
+  background-color: rgb(254, 199, 199);
+  font-size:larger;
+  color:rgb(231, 86, 86);
+}
+.main img{
+  height:250px;
+  padding:10px;
+  filter:saturate(1.5);
+  justify-content: center;
+}
+
+#guide div{
+  display:flex;
+  flex:1;
+  align-items: center;
+  justify-content: center;
+  
+}
